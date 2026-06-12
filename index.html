@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoClima Rural</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌦️ EcoClima Rural</h1>
+    <p>Gerencie sua fazenda de acordo com o clima</p>
+</header>
+
+<main>
+
+<div class="painel">
+
+    <h2>Clima Atual</h2>
+
+    <div id="clima">☀️ Ensolarado</div>
+
+    <button onclick="novoClima()">Atualizar Clima</button>
+
+</div>
+
+<div class="acoes">
+
+    <button onclick="irrigar()">💧 Irrigar</button>
+
+    <button onclick="proteger()">🛡️ Proteger Plantação</button>
+
+    <button onclick="colher()">🌾 Colher</button>
+
+</div>
+
+<div class="dados">
+
+    <p>💰 Dinheiro: R$ <span id="dinheiro">1000</span></p>
+    <p>🌾 Produção: <span id="producao">50</span></p>
+    <p>🏆 Pontos: <span id="pontos">0</span></p>
+
+</div>
+
+<div id="mensagem"></div>
+
+</main>
+
+<footer>
+    Projeto Agrinho 2026
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
